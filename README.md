@@ -3,7 +3,7 @@
 A Windows-style taskbar that lives **inside the Omarchy bar**. Pinned apps and
 running apps sit side by side, so you get a dock without adding a second bar.
 
-<p align="center"><img src="preview.png" alt="Taskbar in the Omarchy bar, with a live window preview open above Chrome"></p>
+<p align="center"><img src="preview.png" alt="Taskbar in the Omarchy bar, with live previews of three Chromium windows open below it"></p>
 
 ## Features
 
